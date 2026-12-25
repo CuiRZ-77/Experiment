@@ -19,6 +19,7 @@
 ```
 .
 ├── README.md
+├── main.py                      # 仓库根入口：转发到 Experiment2/main.py
 ├── .gitignore
 ├── Experiment1/                 # 实验一：噪声标签检测
 │   ├── README.md
@@ -45,3 +46,21 @@
 - **Experiment2** 的 50 篇论文 PDF（约 569 MB）不随仓库提交，可运行
   `python Experiment2/scripts/prepare_data.py --papers` 从 `Experiment2.md` 附录中的链接
   重新下载；向量库 `.chroma/` 也由 `index_papers` / `index_images` 重新生成。
+
+## 快速开始（实验二）
+
+仓库根目录的 `main.py` 是一个薄转发器，等价于 `Experiment2/main.py`：
+
+```bash
+python -m pip install -r Experiment2/requirements.txt
+python Experiment2/scripts/prepare_data.py --papers     # 下载 50 篇论文（可选）
+python main.py index_papers Experiment2/data/papers_raw
+python main.py index_images Experiment2/data/images
+python main.py search_paper "The architecture of the Transformer model (encoder and decoder, self-attention)"
+python main.py search_image "a dog running on the grass"
+python main.py add_paper <path> --topics "CV,NLP,RL"
+python main.py organize_papers <dir> --topics "CV,NLP,RL"
+```
+
+也可以在 `Experiment2/` 目录下直接运行 `python Experiment2/main.py <command>`。详见
+[Experiment2/README.md](Experiment2/README.md)。
