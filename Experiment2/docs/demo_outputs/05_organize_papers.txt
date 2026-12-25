@@ -1,0 +1,19 @@
+﻿organized 6 papers under D:\My\Experiment2\data\demo_organize :
+
+  [Computer Vision]  (1)
+    - 01_Deep_Residual_Learning_for_Image_Recognition.pdf
+
+  [Embodied AI]  (1)
+    - 46_OpenVLA_An_Open_Source_Vision_Language_Action_Model.pdf
+
+  [Generative Models]  (1)
+    - 32_Generative_Adversarial_Networks.pdf
+
+  [Natural Language Processing]  (2)
+    - 11_Attention_Is_All_You_Need.pdf
+    - 13_Language_Models_are_Few_Shot_Learners.pdf
+
+  [Reinforcement Learning]  (1)
+    - 42_Proximal_Policy_Optimization_Algorithms.pdf
+
+index: 6 new, 0 skipped, 1378 chunks

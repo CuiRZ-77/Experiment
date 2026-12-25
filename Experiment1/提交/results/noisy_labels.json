@@ -1,0 +1,402 @@
+[
+  {
+    "filename": "n01498041_7801.JPEG",
+    "annotated_label": "Ibizan hound, Ibizan Podenco",
+    "true_label": "stingray",
+    "clip_predicted": "stingray",
+    "clip_margin": 0.2025,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01753488_6703.JPEG",
+    "annotated_label": "Newfoundland, Newfoundland dog",
+    "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "clip_predicted": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "clip_margin": 0.1427,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01753488_7741.JPEG",
+    "annotated_label": "Ibizan hound, Ibizan Podenco",
+    "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "clip_predicted": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "clip_margin": 0.199,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01773157_1520.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "black and gold garden spider, Argiope aurantia",
+    "clip_predicted": "black and gold garden spider, Argiope aurantia",
+    "clip_margin": 0.2297,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01774384_3946.JPEG",
+    "annotated_label": "scale, weighing machine",
+    "true_label": "black widow, Latrodectus mactans",
+    "clip_predicted": "black widow, Latrodectus mactans",
+    "clip_margin": 0.138,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01796340_20055.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "ptarmigan",
+    "clip_predicted": "ptarmigan",
+    "clip_margin": 0.2045,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01818515_8964.JPEG",
+    "annotated_label": "harvestman, daddy longlegs, Phalangium opilio",
+    "true_label": "macaw",
+    "clip_predicted": "macaw",
+    "clip_margin": 0.2026,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n01843383_6585.JPEG",
+    "annotated_label": "ptarmigan",
+    "true_label": "toucan",
+    "clip_predicted": "toucan",
+    "clip_margin": 0.1971,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02105641_12123.JPEG",
+    "annotated_label": "European fire salamander, Salamandra salamandra",
+    "true_label": "Old English sheepdog, bobtail",
+    "clip_predicted": "Old English sheepdog, bobtail",
+    "clip_margin": 0.1892,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02106030_7554.JPEG",
+    "annotated_label": "stingray",
+    "true_label": "collie",
+    "clip_predicted": "collie",
+    "clip_margin": 0.2003,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02111277_6971.JPEG",
+    "annotated_label": "organ, pipe organ",
+    "true_label": "Newfoundland, Newfoundland dog",
+    "clip_predicted": "Newfoundland, Newfoundland dog",
+    "clip_margin": 0.2118,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02112137_18078.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "chow, chow chow",
+    "clip_predicted": "chow, chow chow",
+    "clip_margin": 0.1874,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02167151_11226.JPEG",
+    "annotated_label": "barn",
+    "true_label": "ground beetle, carabid beetle",
+    "clip_predicted": "ground beetle, carabid beetle",
+    "clip_margin": 0.1842,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02328150_15419.JPEG",
+    "annotated_label": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "true_label": "Angora, Angora rabbit",
+    "clip_predicted": "Angora, Angora rabbit",
+    "clip_margin": 0.1757,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02397096_923.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "warthog",
+    "clip_predicted": "warthog",
+    "clip_margin": 0.1602,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02486261_7715.JPEG",
+    "annotated_label": "parachute, chute",
+    "true_label": "patas, hussar monkey, Erythrocebus patas",
+    "clip_predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "clip_margin": 0.1587,
+    "clip_agrees": false
+  },
+  {
+    "filename": "n02490219_6536.JPEG",
+    "annotated_label": "ground beetle, carabid beetle",
+    "true_label": "marmoset",
+    "clip_predicted": "marmoset",
+    "clip_margin": 0.2169,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02497673_3518.JPEG",
+    "annotated_label": "Blenheim spaniel",
+    "true_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "clip_predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "clip_margin": 0.1404,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02951358_11450.JPEG",
+    "annotated_label": "marmoset",
+    "true_label": "canoe",
+    "clip_predicted": "canoe",
+    "clip_margin": 0.1811,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n02965783_3501.JPEG",
+    "annotated_label": "black widow, Latrodectus mactans",
+    "true_label": "car mirror",
+    "clip_predicted": "car mirror",
+    "clip_margin": 0.1613,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03095699_26813.JPEG",
+    "annotated_label": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "true_label": "container ship, containership, container vessel",
+    "clip_predicted": "container ship, containership, container vessel",
+    "clip_margin": 0.1667,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03208938_5977.JPEG",
+    "annotated_label": "castle",
+    "true_label": "disk brake, disc brake",
+    "clip_predicted": "disk brake, disc brake",
+    "clip_margin": 0.1863,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03218198_598.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "dogsled, dog sled, dog sleigh",
+    "clip_predicted": "dogsled, dog sled, dog sleigh",
+    "clip_margin": 0.2068,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03325584_10680.JPEG",
+    "annotated_label": "ptarmigan",
+    "true_label": "feather boa, boa",
+    "clip_predicted": "feather boa, boa",
+    "clip_margin": 0.1962,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03444034_5021.JPEG",
+    "annotated_label": "stingray",
+    "true_label": "go-kart",
+    "clip_predicted": "go-kart",
+    "clip_margin": 0.1826,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03444034_8415.JPEG",
+    "annotated_label": "Ibizan hound, Ibizan Podenco",
+    "true_label": "go-kart",
+    "clip_predicted": "go-kart",
+    "clip_margin": 0.1872,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03633091_5578.JPEG",
+    "annotated_label": "Angora, Angora rabbit",
+    "true_label": "ladle",
+    "clip_predicted": "ladle",
+    "clip_margin": 0.1791,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03759954_18744.JPEG",
+    "annotated_label": "English springer, English springer spaniel",
+    "true_label": "microphone, mike",
+    "clip_predicted": "microphone, mike",
+    "clip_margin": 0.1499,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03763968_12741.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "military uniform",
+    "clip_predicted": "military uniform",
+    "clip_margin": 0.2093,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03854065_64701.JPEG",
+    "annotated_label": "wok",
+    "true_label": "organ, pipe organ",
+    "clip_predicted": "organ, pipe organ",
+    "clip_margin": 0.1875,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n03930630_19004.JPEG",
+    "annotated_label": "Old English sheepdog, bobtail",
+    "true_label": "pickup, pickup truck",
+    "clip_predicted": "pickup, pickup truck",
+    "clip_margin": 0.1816,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04141076_42138.JPEG",
+    "annotated_label": "Blenheim spaniel",
+    "true_label": "sax, saxophone",
+    "clip_predicted": "sax, saxophone",
+    "clip_margin": 0.1816,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04141076_42764.JPEG",
+    "annotated_label": "ptarmigan",
+    "true_label": "sax, saxophone",
+    "clip_predicted": "sax, saxophone",
+    "clip_margin": 0.1964,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04200800_13215.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "shoe shop, shoe-shop, shoe store",
+    "clip_predicted": "shoe shop, shoe-shop, shoe store",
+    "clip_margin": 0.1472,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04201297_5915.JPEG",
+    "annotated_label": "amphibian, amphibious vehicle",
+    "true_label": "shoji",
+    "clip_predicted": "kimono",
+    "clip_margin": 0.0733,
+    "clip_agrees": false
+  },
+  {
+    "filename": "n04201297_759.JPEG",
+    "annotated_label": "warthog",
+    "true_label": "shoji",
+    "clip_predicted": "shoji",
+    "clip_margin": 0.0964,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04344873_14045.JPEG",
+    "annotated_label": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "true_label": "studio couch, day bed",
+    "clip_predicted": "studio couch, day bed",
+    "clip_margin": 0.1244,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04371774_5827.JPEG",
+    "annotated_label": "English springer, English springer spaniel",
+    "true_label": "swing",
+    "clip_predicted": "swing",
+    "clip_margin": 0.1641,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04372370_15845.JPEG",
+    "annotated_label": "ground beetle, carabid beetle",
+    "true_label": "switch, electric switch, electrical switch",
+    "clip_predicted": "switch, electric switch, electrical switch",
+    "clip_margin": 0.1574,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04398044_6461.JPEG",
+    "annotated_label": "black widow, Latrodectus mactans",
+    "true_label": "teapot",
+    "clip_predicted": "teapot",
+    "clip_margin": 0.1394,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04493381_7677.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "tub, vat",
+    "clip_predicted": "tub, vat",
+    "clip_margin": 0.1485,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04505470_1694.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "typewriter keyboard",
+    "clip_predicted": "typewriter keyboard",
+    "clip_margin": 0.1794,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04548362_37677.JPEG",
+    "annotated_label": "bolete",
+    "true_label": "wallet, billfold, notecase, pocketbook",
+    "clip_predicted": "wallet, billfold, notecase, pocketbook",
+    "clip_margin": 0.1561,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n04596742_11751.JPEG",
+    "annotated_label": "harvestman, daddy longlegs, Phalangium opilio",
+    "true_label": "wok",
+    "clip_predicted": "wok",
+    "clip_margin": 0.1666,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n07584110_3022.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "consomme",
+    "clip_predicted": "consomme",
+    "clip_margin": 0.1776,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n07584110_7415.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "consomme",
+    "clip_predicted": "consomme",
+    "clip_margin": 0.1919,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n07753275_1559.JPEG",
+    "annotated_label": "swing",
+    "true_label": "pineapple, ananas",
+    "clip_predicted": "pineapple, ananas",
+    "clip_margin": 0.1989,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n07754684_18594.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "jackfruit, jak, jack",
+    "clip_predicted": "jackfruit, jak, jack",
+    "clip_margin": 0.2177,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n07754684_33567.JPEG",
+    "annotated_label": "European fire salamander, Salamandra salamandra",
+    "true_label": "jackfruit, jak, jack",
+    "clip_predicted": "jackfruit, jak, jack",
+    "clip_margin": 0.2222,
+    "clip_agrees": true
+  },
+  {
+    "filename": "n07880968_6174.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "burrito",
+    "clip_predicted": "burrito",
+    "clip_margin": 0.1858,
+    "clip_agrees": true
+  }
+]

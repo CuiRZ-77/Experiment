@@ -1,0 +1,20 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Experiment 2: large artifacts stay local ---
+# 50 paper PDFs (~569 MB) can be re-downloaded:
+#   python Experiment2/scripts/prepare_data.py --papers
+# Links are listed in Experiment2/Experiment2.md appendix.
+Experiment2/data/papers_raw/
+# ChromaDB vector store (rebuilt by index_papers / index_images)
+Experiment2/.chroma/
+.chroma/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

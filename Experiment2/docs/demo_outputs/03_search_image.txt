@@ -1,0 +1,9 @@
+﻿ 1. [0.299] 000000000307.jpg
+     file: D:\My\Experiment2\data\images\000000000307.jpg
+     ######
+ 2. [0.256] 000000000474.jpg
+     file: D:\My\Experiment2\data\images\000000000474.jpg
+     #####
+ 3. [0.253] 000000000309.jpg
+     file: D:\My\Experiment2\data\images\000000000309.jpg
+     #####

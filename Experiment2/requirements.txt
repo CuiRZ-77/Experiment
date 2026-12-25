@@ -1,0 +1,11 @@
+# Local Multimodal AI Agent — dependencies
+torch>=2.0
+torchvision>=0.15
+sentence-transformers>=3.0
+open-clip-torch>=2.24
+chromadb>=0.5
+pymupdf>=1.24
+pillow>=10
+requests>=2.31
+# OpenAI-compatible cloud API client (optional, already used for local runs is not required)
+openai>=1.0

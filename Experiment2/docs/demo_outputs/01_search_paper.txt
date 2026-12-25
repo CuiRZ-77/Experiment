@@ -1,0 +1,12 @@
+﻿ 1. [0.803] Attention Is All You Need  p.3
+     file: D:\My\Experiment2\data\papers_raw\11_Attention_Is_All_You_Need.pdf
+     Figure 1: The Transformer - model architecture. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, ...
+     ################
+ 2. [0.732] High-Resolution Image Synthesis with Latent Diffusion Models  p.25
+     file: D:\My\Experiment2\data\papers_raw\35_High_Resolution_Image_Synthesis_with_Latent_Diffusion_Models.pdf
+     15] architecture and replace the self-attention layer with a shallow (unmasked) transformer consisting of T blocks with alternating layers of (i) self-attention, (ii) a position-wise MLP and (iii) a c...
+     ###############
+ 3. [0.695] End-to-End Object Detection with Transformers  p.7
+     file: D:\My\Experiment2\data\papers_raw\04_End_to_End_Object_Detection_with_Transformers.pdf
+     detection (class and bounding box) or a 鈥渘o object鈥?class. Transformer decoder. The decoder follows the standard architecture of the transformer, transforming N embeddings of size d using multi-headed...
+     ##############
